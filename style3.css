@@ -1,0 +1,139 @@
+.events-heading {
+    color: black;
+    font-size: 28px;
+    font-weight: bold;
+    text-align: center;
+    background: rgb(225, 184, 241);
+    padding: 20px;
+    
+}
+.events {
+  display: flex;
+  overflow-x: auto;
+  gap: 15px;
+  padding: 15px;
+  background: black
+}
+
+.event-card {
+  min-width: 250px;
+  position: relative;
+
+}
+
+.event-card img {
+  width: 100%;
+  border-radius: 10px;
+}
+
+.event-card p {
+  position: absolute;
+  bottom: 10px;
+  left: 10px;
+  color: rgb(250, 242, 242);
+  font-size: 20px;
+}
+
+.footer {
+  background: #dfa9f5;
+  color: rgb(12, 11, 11);
+  padding: 200px 60px; 
+  width: 100%;
+}
+
+.footer-container {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr); 
+  gap: 150px; 
+  max-width: 1200px;
+  margin: auto;
+}
+
+.footer h3 {
+  font-size: 30px;
+  font-weight: 700;
+  margin-bottom: 10px;
+}
+
+.footer p {
+  font-size: 20px;
+  margin: 10px 0;
+  color: #030303;
+  cursor: pointer;
+}
+
+.footer p:hover {
+  color: white;
+}
+
+/* Newsletter section */
+.newsletter h3 {
+  font-size: 22px;
+}
+
+.newsletter p {
+  font-size: 14px;
+  color: #aaa;
+  margin-bottom: 15px;
+}
+
+.newsletter {
+  display: flex;
+  flex-direction: column;
+}
+
+.newsletter input {
+  padding: 14px;
+  border-radius: 8px;
+  border: none;
+  background: #111;
+  color: white;
+  margin-bottom: 10px;
+}
+
+.newsletter button {
+  padding: 14px;
+  border-radius: 8px;
+  border: none;
+  background: linear-gradient(to right, #8e2de2, #ff6a00);
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.filter-bar {
+  display: flex;
+  justify-content: center;
+  gap: 60px;
+  background:  rgb(225, 184, 241);
+  padding: 15px 10px;
+  border-bottom: 1px solid #464141;
+  font-weight: bold;
+ }
+
+.filter-bar span {
+  color: #000000;
+  font-size: 30px;
+  cursor: pointer;
+  position: relative;
+  padding-top: 5px;
+  padding-bottom: 5px;
+}
+
+.filter-bar span:hover {
+  color: white;
+}
+
+.posts {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: 5px;
+  background: rgb(203, 138, 216);
+  padding: 10px;
+}
+
+.posts img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+}
